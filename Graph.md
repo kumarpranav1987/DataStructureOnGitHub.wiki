@@ -1,1 +1,3 @@
-### ### Data Structures For Graphs
+### Data Structures For Graphs
+* Adjacency Matrix
+* Adjacency List
