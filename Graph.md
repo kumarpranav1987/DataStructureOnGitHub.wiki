@@ -2,5 +2,6 @@
 * Adjacency Matrix
 * Adjacency List
 ### Graph Traversal
-* BFS
+* BFS 
+
 * DFS
