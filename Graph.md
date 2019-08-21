@@ -10,7 +10,7 @@
 **DFS Edge Types**  
 1)Tree Edge  
 2)Back Edge  
-**Articulation Point**  
+**Articulation Point Or Cut Vertex**  
 **Biconnected Graph**  
 ### Directed 
 **DFS Edge Types**  
