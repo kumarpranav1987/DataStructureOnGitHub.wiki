@@ -11,3 +11,11 @@
 1)Tree Edge  
 2)Back Edge  
 ### Directed 
+**DFS Edge Types**  
+1)Tree Edge  
+2)Back Edge  
+3)Forward Edge  
+4)Cross Edge  
+
+**Topological Sorting**  
+**Strongly Connected Components**
