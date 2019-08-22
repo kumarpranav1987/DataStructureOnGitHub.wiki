@@ -11,10 +11,10 @@
 1)Tree Edge  
 2)Back Edge  
 _**Read and Solve below Topics from Hackerearth**_  
-**Articulation Point Or Cut Vertex**  
-**Biconnected Graph**  
-**BiConnected Components**  
-**Bridge In Graph**
+**a) Articulation Point Or Cut Vertex**  
+**b) Biconnected Graph**  
+**c) BiConnected Components**  
+**d) Bridge In Graph**
 ### Directed 
 **DFS Edge Types**  
 1)Tree Edge  
