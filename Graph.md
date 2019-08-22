@@ -12,7 +12,8 @@
 2)Back Edge  
 **Articulation Point Or Cut Vertex**  
 **Biconnected Graph**  
-**BiConnected Components**
+**BiConnected Components**  
+**Bridge In Graph**
 ### Directed 
 **DFS Edge Types**  
 1)Tree Edge  
