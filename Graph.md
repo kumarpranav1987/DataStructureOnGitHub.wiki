@@ -14,7 +14,8 @@ _**Read and Solve below Topics from Hackerearth**_
 **a) Articulation Point Or Cut Vertex**  
 **b) Biconnected Graph**  
 **c) BiConnected Components**  
-1. [Hacker Earth Tutorial](https://www.hackerearth.com/practice/algorithms/graphs/biconnected-components/tutorial/)  
+1. [Hacker Earth Tutorial](https://www.hackerearth.com/practice/algorithms/graphs/biconnected-components/tutorial/) 
+ 
 **d) Bridge In Graph**
 ### Directed 
 **DFS Edge Types**  
