@@ -25,3 +25,4 @@ _**Read and Solve below Topics from Hackerearth**_
 **Topological Sorting**  
 **Strongly Connected Components**  
 1. [HackerEarth Strongly Connected Components Tutorial](https://www.hackerearth.com/practice/algorithms/graphs/strongly-connected-components/tutorial/)
+2. [Geeks For Geeks](https://www.geeksforgeeks.org/strongly-connected-components/)
