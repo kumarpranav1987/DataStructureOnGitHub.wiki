@@ -23,6 +23,16 @@ _**Read and Solve below Topics from Hackerearth**_
 2)Back Edge  
 3)Forward Edge  
 4)Cross Edge  
+```
+int edge_classification(int x, int y){  
+   if (parent[y] == x) return(TREE);  
+   if (discovered[y] && !processed[y]) return(BACK);  
+   if (processed[y] && (entry_time[y]>entry_time[x])) return(FORWARD);  
+   if (processed[y] && (entry_time[y]<entry_time[x])) return(CROSS);  
+}
+```
+
+
 
 **Topological Sorting And All Possible Topological Sort of a given Graph**  
 1. [Look at Second Approach in HackerEarth](https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/tutorial/)  
