@@ -24,6 +24,7 @@ _**Read and Solve below Topics from Hackerearth**_
 
 **Topological Sorting**  
 1. [Look at Second Approach in HackerEarth](https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/tutorial/)  
+
 **Strongly Connected Components**  
 1. [HackerEarth Strongly Connected Components Tutorial](https://www.hackerearth.com/practice/algorithms/graphs/strongly-connected-components/tutorial/)
 2. [Geeks For Geeks Strongly Connected Components Tutorial](https://www.geeksforgeeks.org/strongly-connected-components/)
