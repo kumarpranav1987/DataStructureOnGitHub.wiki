@@ -23,5 +23,5 @@ _**Read and Solve below Topics from Hackerearth**_
 4)Cross Edge  
 
 **Topological Sorting**  
-**Strongly Connected Components**
-[HackerEarth Strongly Connected Components Tutorial](https://github.com/kumarpranav1987/DataStructureOnGitHub/wiki/Graph/_edit)
+**Strongly Connected Components**  
+1. [HackerEarth Strongly Connected Components Tutorial](https://github.com/kumarpranav1987/DataStructureOnGitHub/wiki/Graph/_edit)
