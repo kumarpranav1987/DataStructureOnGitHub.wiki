@@ -24,4 +24,4 @@ _**Read and Solve below Topics from Hackerearth**_
 
 **Topological Sorting**  
 **Strongly Connected Components**  
-1. [HackerEarth Strongly Connected Components Tutorial](https://github.com/kumarpranav1987/DataStructureOnGitHub/wiki/Graph/_edit)
+1. [HackerEarth Strongly Connected Components Tutorial](https://www.hackerearth.com/practice/algorithms/graphs/strongly-connected-components/tutorial/)
