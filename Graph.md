@@ -24,7 +24,7 @@ _**Read and Solve below Topics from Hackerearth**_
 3)Forward Edge  
 4)Cross Edge  
 
-**Topological Sorting**  
+**Topological Sorting And All Possible Topological Sort of a given Graph**  
 1. [Look at Second Approach in HackerEarth](https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/tutorial/)  
 
 **Strongly Connected Components**  
